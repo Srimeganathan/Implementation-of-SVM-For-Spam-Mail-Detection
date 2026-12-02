@@ -29,8 +29,8 @@ Evaluate Model: Calculate and display accuracy with metrics.accuracy_score.
 ```
 /*
 Program to implement the SVM For Spam Mail Detection..
-Developed by: AADHAV S
-RegisterNumber:  212224220001
+Developed by: Srimeganathan S
+RegisterNumber:  212224230273
 */
 
 import chardet
